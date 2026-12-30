@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Euro converter</title>
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100svh; display:grid; place-items:center; background:#edf2ed; color:#123e34; font:16px system-ui }
+    main { width:min(92%,480px); background:white; padding:clamp(20px,5vw,40px); border-radius:24px; box-shadow:0 16px 60px #153e3010 }
+    small { letter-spacing:2px; font-weight:700; color:#467566 }
+    h1 { margin:8px 0 28px; letter-spacing:-1px }
+    form { display:grid; grid-template-columns:3fr 2fr; gap:16px }
+    input,select,button { width:100%; padding:14px; border:1px solid #bbccc6; border-radius:10px; font:inherit; background:white; color:inherit; margin-top:6px }
+    label { min-width:0 }
+    button { grid-column:1/-1; background:#125541; color:white; cursor:pointer; font-weight:bold }
+    button:hover { background:#093b2c }
+    section { margin:24px 0 16px; padding:20px; border-radius:14px; background:#dcf6d5; overflow-wrap:anywhere }
+    strong { display:block; font-size:1.8rem; margin-bottom:6px }
+    footer { font-size:.86rem; color:#467566 }
+  </style>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <small>EUR &rarr; FX</small>
+    <h1>Euro converter</h1>
+    <form>
+      <label>Amount (EUR)
+        <input type="number" name="amount" min="0.01" max="1000000" step="0.01" value="100" required>
+      </label>
+      <label>Convert to
+        <select name="to">
+          <option>USD</option><option>GBP</option><option>CHF</option><option>JPY</option><option>TRY</option>
+        </select>
+      </label>
+      <button>Convert &rarr;</button>
+    </form>
+    <section aria-live="polite"><strong></strong><span></span></section>
+    <footer>Reference rates from Frankfurter</footer>
+  </main>
+</body>
+</html>
