@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/sejlakafedzic-ibu/web-lab13-rates/actions/workflows/ci.yml/badge.svg)
 
-**Live app** - pending first deployment
+**Live app** [https://web-lab13-rates.onrender.com](https://web-lab13-rates.onrender.com)
 
 Convert euros to USD, GBP, CHF, JPY or TRY. The page calls
 `GET /api/convert.php?amount=100&to=USD`. PHP fetches the latest EUR rates
