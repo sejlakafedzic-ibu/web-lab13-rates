@@ -11,7 +11,7 @@ final class ConverterTest extends TestCase
         $raw = ['base' => 'EUR', 'date' => '2026-01-12', 'rates' => ['USD' => 1.1234]];
         $this->assertSame([
             'currency' => 'USD',
-            'amount' => 11.24,
+            'amount' => 11.23,
             'rate' => 1.1234,
             'date' => '2026-01-12',
         ], Converter::convert($raw, 10, 'USD'));

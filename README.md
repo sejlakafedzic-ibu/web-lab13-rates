@@ -28,4 +28,8 @@ Check the deployed commit at `/api/health.php`.
 
 ## Red run (not deployed)
 
-Pending CI deployment check.
+[CI run #2](https://github.com/sejlakafedzic-ibu/web-lab13-rates/actions/runs/52732380510)
+failed after I deliberately changed the expected result from 11.23 to 11.24
+in commit `e0a2147`. With Render set to **After CI Checks Pass**, the
+[health endpoint](https://web-lab13-rates.onrender.com/api/health.php)
+still reported the previous commit `33bae87` after the failure.
